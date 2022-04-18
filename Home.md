@@ -25,5 +25,5 @@ Nginx
 Flask
 ![image](https://user-images.githubusercontent.com/77658589/163776474-6eef5131-cbf5-4fa9-b110-4caee7f156a9.png)
 Python
-![image](https://user-images.githubusercontent.com/77658589/163776560-7056d636-14af-4449-a231-a294c7f65b0e.png)
+![image](https://user-images.githubusercontent.com/77658589/163776682-f6c806bc-6eae-4f92-94d0-f61668fc7a14.png)
 Docker
